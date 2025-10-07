@@ -1,0 +1,47 @@
+/* Body styling */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center; /* Center the text */
+  color: #333;
+  background-color:aqua
+}
+
+/* Style for the title */
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #222;
+}
+/* Styles for images */
+img {
+  height: 250px;
+  width: auto;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Add hover effect to images for a modern touch */
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+}
+.mywhite {
+color: white
+}
+div {
+	background-color: black; /* Black background */
+  padding: 50px;         /* Space around images */
+  border-radius: 10px;   /* Optional rounded corners */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+  display: flex;         /* Flex layout for responsive arrangement */
+  flex-wrap: wrap;       /* Wrap images to next line if needed */
+  justify-content: center; /* Center images horizontally */
+  gap: 15px;             /* Space between images */
+}
